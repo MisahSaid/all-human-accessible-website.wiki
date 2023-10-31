@@ -1,0 +1,21 @@
+Bij deze deeltaak moesten wij onze ontwikkeling gaan schetsen. Om tot het "eindresultaat" te komen moest je een paar punten doorlopen:
+
+1. Verzamelen van informatie voor jouw praatplaat;
+2. Structureren;
+3. Meerdere ideeën schetsen (divergeren);
+4. Een idee uitwerken (convergeren).
+
+### 1. Verzamelen van informatie voor jouw praatplaat & 2. Structureren 🤔
+![WhatsApp Image 2023-10-31 at 11 51 49](https://github.com/MisahSaid/all-human-accessible-website/assets/144008464/40bbfa22-5cb3-4682-8268-fcd947336f64)
+
+### Meerdere ideeën schetsen (divergeren) 🤪
+![WhatsApp Image 2023-10-31 at 11 52 04](https://github.com/MisahSaid/all-human-accessible-website/assets/144008464/2e93b3ab-18f0-474f-ba40-cabef88ac599)
+
+### 4. Een idee uitwerken (convergeren) 🍳
+![WhatsApp Image 2023-10-31 at 11 52 19](https://github.com/MisahSaid/all-human-accessible-website/assets/144008464/5edf8df4-c4d3-4f20-839e-46420f328f38)
+
+Ik heb een keuze gemaakt welke schets ik wilde uitwerken & een plannetje gemaakt wat ik ongeveer zou willen verwerken en hoe ik dat zou gaan visualiseren. 
+
+![WhatsApp Image 2023-10-31 at 11 52 35](https://github.com/MisahSaid/all-human-accessible-website/assets/144008464/352cd8ac-3ed2-4063-b70b-d140d8318375)
+
+✨ Het eindresultaat ✨
