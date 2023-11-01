@@ -23,3 +23,11 @@ Ik heb een keuze gemaakt welke schets ik wilde uitwerken & een plannetje gemaakt
 ![WhatsApp Image 2023-10-31 at 11 52 35](https://github.com/MisahSaid/all-human-accessible-website/assets/144008464/352cd8ac-3ed2-4063-b70b-d140d8318375)
 
 ✨ Het eindresultaat ✨
+
+Een kunstwerk waar je kunt zien waar ik aan werk. Maar wat zie je nou precies? Ik ben begonnen met **start** hier wilde ik je laten zien wat ik eigenlijk al kon voordat ik aan de opleiding begon "wat neem je mee op reis". 
+
+**Current**, hier laat ik met behulp van een to do list zien waar ik mee bezig ben. 
+
+**01 FEB** best gek een datum maar voor mij is dit een mijlpaal waar ik naar toe werk. Dit is voor mij een persoonlijke deadline. 
+
+**Leerjaar 2**, een mailtje naar Daily Paper dit staat eigenlijk voor dat ik super graag stage zou willen gaan lopen bij een bedrijf zoals Dialy Paper.
