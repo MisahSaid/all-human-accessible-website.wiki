@@ -11,6 +11,10 @@ Bij deze deeltaak moesten wij onze ontwikkeling gaan schetsen. Om tot het "eindr
 ### Meerdere ideeën schetsen (divergeren) 🤪
 ![WhatsApp Image 2023-10-31 at 11 52 04](https://github.com/MisahSaid/all-human-accessible-website/assets/144008464/2e93b3ab-18f0-474f-ba40-cabef88ac599)
 
+Ik heb 3 metaforen gekozen wat ik toepasselijk vond bij mijn process. Hieruit heb ik gekozen om "de wereld reis" uit te werken. Ik heb hiervoor gekozen omdat je wanneer je reist (ik althans) graag foto's maak van de mooiste plekken/ mooiste herinneringen. 
+
+En ik zie de pad naar het einde als een avontuur vol met mijlpalen en doelen om te behalen. 
+
 ### 4. Een idee uitwerken (convergeren) 🍳
 ![WhatsApp Image 2023-10-31 at 11 52 19](https://github.com/MisahSaid/all-human-accessible-website/assets/144008464/5edf8df4-c4d3-4f20-839e-46420f328f38)
 
