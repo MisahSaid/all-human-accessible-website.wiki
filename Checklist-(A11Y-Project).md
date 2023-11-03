@@ -72,4 +72,4 @@ NO!!! 😵😵😵😵😵
 
 
 ## Conclusie
-Ik moet bij bepaalde pagina's de kleuren veranderen, het kan door bijvoorbeeld de kleur donker te maken of gewoon een andere kleur kiezen. 🤔
+Ik moet bij bepaalde pagina's de kleuren veranderen, het kan door bijvoorbeeld de kleur donker te maken of gewoon een andere kleur kiezen. Waarom? Zodat het gebruiksvriendelijker is en beter te lezen/navigeren is. 🤔
