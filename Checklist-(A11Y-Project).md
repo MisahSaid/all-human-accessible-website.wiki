@@ -70,3 +70,6 @@ Is the text still legible? Yes, but it would be much better if I for example wou
 
 NO!!! 😵😵😵😵😵
 
+
+## Conclusie
+Ik moet bij bepaalde pagina's de kleuren veranderen, het kan door bijvoorbeeld de kleur donker te maken of gewoon een andere kleur kiezen. 🤔
